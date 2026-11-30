@@ -1,7 +1,8 @@
 {
-  "fetched_at": "2026-11-29T11:46:58+08:00",
+  "fetched_at": "2026-11-30T08:04:57+08:00",
   "timezone": "Asia/Shanghai",
-  "source": "https://hailuo.dwzjd.com/api/products?limit=300&page=N",
+  "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
+  "status": "ok",
   "target_ids": [
     778,
     789,
@@ -15,19 +16,130 @@
     2543,
     2617
   ],
-  "status": "error",
-  "missing_ids": [
-    778,
-    789,
-    2183,
-    2232,
-    2453,
-    2454,
-    2457,
-    2464,
-    2542,
-    2543,
-    2617
+  "items": [
+    {
+      "id": 778,
+      "target_name": "PS5 龙之信条2",
+      "baseline": 138,
+      "price": 84,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 41,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 84,
+      "cumulative_change": 54
+    },
+    {
+      "id": 789,
+      "target_name": "PS5 巫师3年度版",
+      "baseline": 145,
+      "price": 109,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 491,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 109,
+      "cumulative_change": 36
+    },
+    {
+      "id": 2183,
+      "target_name": "PS5 红色沙漠",
+      "baseline": 454,
+      "price": 239,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 103,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 220,
+      "cumulative_change": 215
+    },
+    {
+      "id": 2232,
+      "target_name": "PS5 卡普空大作9/安魂曲",
+      "baseline": 305,
+      "price": 260,
+      "sku_label": "中文,二手盒装（版本随机）",
+      "stock": 231,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 260,
+      "cumulative_change": 45
+    },
+    {
+      "id": 2453,
+      "target_name": "NS2 艾尔登法环 褪色者版",
+      "baseline": 453,
+      "price": 334,
+      "sku_label": "中文,二手盒装 现货即发",
+      "stock": 462,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 334,
+      "cumulative_change": 119
+    },
+    {
+      "id": 2454,
+      "target_name": "PS5 漫威金刚狼",
+      "baseline": 229,
+      "price": 169,
+      "sku_label": "简体中文,二手盒装 现货 顺丰快递",
+      "stock": 1093,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 169,
+      "cumulative_change": 60
+    },
+    {
+      "id": 2457,
+      "target_name": "PS5 鬼武者 剑之道",
+      "baseline": 245,
+      "price": 183,
+      "sku_label": "简体中文,二手盒装 现货即发",
+      "stock": 856,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 175,
+      "cumulative_change": 62
+    },
+    {
+      "id": 2464,
+      "target_name": "NS2 火焰纹章 万紫千红",
+      "baseline": 380,
+      "price": 310,
+      "sku_label": "中文,二手盒装 现货 顺丰快递",
+      "stock": 577,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 310,
+      "cumulative_change": 70
+    },
+    {
+      "id": 2542,
+      "target_name": "NS2 最终幻想 共鸣（订购）",
+      "baseline": 299,
+      "price": 255,
+      "sku_label": "中文,二手盒装",
+      "stock": 103,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 255,
+      "cumulative_change": 44
+    },
+    {
+      "id": 2543,
+      "target_name": "PS5 致命躯壳2",
+      "baseline": 279,
+      "price": 200,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 80,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 200,
+      "cumulative_change": 79
+    },
+    {
+      "id": 2617,
+      "target_name": "NS2 龙之信条2 黑暗再临",
+      "baseline": 249,
+      "price": 234,
+      "sku_label": "中文,二手盒装",
+      "stock": 55,
+      "price_source": "logged_in_browser_sale_price",
+      "known_low": 234,
+      "cumulative_change": 15
+    }
   ],
-  "error": "RuntimeError: direct=ConnectionError:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | resolve(121.196.100.254,default)=curl 92: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1) | resolve(121.196.100.254,http1.1)=curl 56: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0"
+  "missing_ids": [],
+  "price_errors": {},
+  "scan_seconds": 36
 }
