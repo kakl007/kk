@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T08:04:57+08:00",
+  "fetched_at": "2026-12-01T08:05:08+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -34,7 +34,7 @@
       "baseline": 145,
       "price": 109,
       "sku_label": "简体中文,二手盒装",
-      "stock": 491,
+      "stock": 496,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 109,
       "cumulative_change": 36
@@ -45,7 +45,7 @@
       "baseline": 454,
       "price": 239,
       "sku_label": "简体中文,二手盒装",
-      "stock": 103,
+      "stock": 100,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 220,
       "cumulative_change": 215
@@ -54,12 +54,12 @@
       "id": 2232,
       "target_name": "PS5 卡普空大作9/安魂曲",
       "baseline": 305,
-      "price": 260,
+      "price": 225,
       "sku_label": "中文,二手盒装（版本随机）",
       "stock": 231,
       "price_source": "logged_in_browser_sale_price",
-      "known_low": 260,
-      "cumulative_change": 45
+      "known_low": 225,
+      "cumulative_change": 80
     },
     {
       "id": 2453,
@@ -67,7 +67,7 @@
       "baseline": 453,
       "price": 334,
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 462,
+      "stock": 460,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 334,
       "cumulative_change": 119
@@ -78,7 +78,7 @@
       "baseline": 229,
       "price": 169,
       "sku_label": "简体中文,二手盒装 现货 顺丰快递",
-      "stock": 1093,
+      "stock": 1094,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 169,
       "cumulative_change": 60
@@ -89,7 +89,7 @@
       "baseline": 245,
       "price": 183,
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 856,
+      "stock": 862,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 175,
       "cumulative_change": 62
@@ -100,7 +100,7 @@
       "baseline": 380,
       "price": 310,
       "sku_label": "中文,二手盒装 现货 顺丰快递",
-      "stock": 577,
+      "stock": 586,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 310,
       "cumulative_change": 70
@@ -122,7 +122,7 @@
       "baseline": 279,
       "price": 200,
       "sku_label": "简体中文,二手盒装",
-      "stock": 80,
+      "stock": 82,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 200,
       "cumulative_change": 79
@@ -133,7 +133,7 @@
       "baseline": 249,
       "price": 234,
       "sku_label": "中文,二手盒装",
-      "stock": 55,
+      "stock": 56,
       "price_source": "logged_in_browser_sale_price",
       "known_low": 234,
       "cumulative_change": 15
