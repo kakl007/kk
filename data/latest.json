@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T07:58:40+08:00",
+  "fetched_at": "2026-12-03T07:57:46+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -46,7 +46,7 @@
       "price": 239,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 99,
+      "stock": 98,
       "known_low": 220,
       "cumulative_change": 215
     },
@@ -68,7 +68,7 @@
       "price": 334,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 459,
+      "stock": 458,
       "known_low": 334,
       "cumulative_change": 119
     },
@@ -79,7 +79,7 @@
       "price": 169,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货 顺丰快递",
-      "stock": 1095,
+      "stock": 1093,
       "known_low": 169,
       "cumulative_change": 60
     },
@@ -90,7 +90,7 @@
       "price": 183,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 863,
+      "stock": 864,
       "known_low": 175,
       "cumulative_change": 62
     },
@@ -101,7 +101,7 @@
       "price": 310,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货 顺丰快递",
-      "stock": 586,
+      "stock": 587,
       "known_low": 310,
       "cumulative_change": 70
     },
@@ -112,7 +112,7 @@
       "price": 255,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 101,
+      "stock": 97,
       "known_low": 255,
       "cumulative_change": 44
     },
@@ -123,7 +123,7 @@
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 84,
+      "stock": 85,
       "known_low": 200,
       "cumulative_change": 79
     },
@@ -131,15 +131,15 @@
       "id": 2617,
       "target_name": "NS2 龙之信条2 黑暗再临",
       "baseline": 249,
-      "price": 234,
+      "price": 225,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 57,
-      "known_low": 234,
-      "cumulative_change": 15
+      "stock": 63,
+      "known_low": 225,
+      "cumulative_change": 24
     }
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": 36
+  "scan_seconds": 43
 }
