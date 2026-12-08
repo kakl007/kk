@@ -138,5 +138,8 @@
       "known_low": 219,
       "cumulative_change": 30
     }
-  ]
+  ],
+  "missing_ids": [],
+  "price_errors": {},
+  "scan_seconds": 44
 }
