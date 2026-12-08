@@ -2,16 +2,16 @@
   "schema_version": 1,
   "description": "Immutable per-day report price checkpoints. Compare against previous published report, not previous calendar day's final upstream fetch. Null means missing. Retired IDs remain excluded.",
   "target_ids": [
+    778,
     789,
     2183,
     2232,
-    778,
     2453,
-    2457,
-    2543,
-    2464,
     2454,
+    2457,
+    2464,
     2542,
+    2543,
     2617
   ],
   "reports": [
@@ -851,6 +851,25 @@
         "2454": 170,
         "2457": 188,
         "2464": 308,
+        "2542": 255,
+        "2543": 200,
+        "2617": 219
+      },
+      "missing_ids": []
+    },
+    {
+      "report_date": "2026-12-08",
+      "report_fetched_at": "2026-12-08T08:00:01+08:00",
+      "source": "2026-12-08 synced local logged-in Chrome",
+      "prices": {
+        "778": 90,
+        "789": 119,
+        "2183": 239,
+        "2232": 239,
+        "2453": 320,
+        "2454": 170,
+        "2457": 189,
+        "2464": 302,
         "2542": 255,
         "2543": 200,
         "2617": 219
