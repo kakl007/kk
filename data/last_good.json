@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T17:53:18+08:00",
+  "fetched_at": "2026-12-09T08:01:46+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -35,7 +35,7 @@
       "price": 119,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 492,
+      "stock": 491,
       "known_low": 109,
       "cumulative_change": 26
     },
@@ -46,7 +46,7 @@
       "price": 244,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 104,
+      "stock": 102,
       "known_low": 220,
       "cumulative_change": 210
     },
@@ -87,23 +87,23 @@
       "id": 2457,
       "target_name": "PS5 鬼武者 剑之道",
       "baseline": 245,
-      "price": 189,
+      "price": 194,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 858,
+      "stock": 855,
       "known_low": 175,
-      "cumulative_change": 56
+      "cumulative_change": 51
     },
     {
       "id": 2464,
       "target_name": "NS2 火焰纹章 万紫千红",
       "baseline": 380,
-      "price": 302,
+      "price": 309,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 617,
+      "stock": 618,
       "known_low": 302,
-      "cumulative_change": 78
+      "cumulative_change": 71
     },
     {
       "id": 2542,
@@ -112,7 +112,7 @@
       "price": 255,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 92,
+      "stock": 91,
       "known_low": 255,
       "cumulative_change": 44
     },
@@ -138,8 +138,5 @@
       "known_low": 219,
       "cumulative_change": 30
     }
-  ],
-  "missing_ids": [],
-  "price_errors": {},
-  "scan_seconds": 44
+  ]
 }
