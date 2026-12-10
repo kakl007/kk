@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T08:01:46+08:00",
+  "fetched_at": "2026-12-10T08:02:02+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -24,7 +24,7 @@
       "price": 95,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 34,
+      "stock": 35,
       "known_low": 84,
       "cumulative_change": 43
     },
@@ -32,12 +32,12 @@
       "id": 789,
       "target_name": "PS5 巫师3年度版",
       "baseline": 145,
-      "price": 119,
+      "price": 127,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
       "stock": 491,
       "known_low": 109,
-      "cumulative_change": 26
+      "cumulative_change": 18
     },
     {
       "id": 2183,
@@ -46,7 +46,7 @@
       "price": 244,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 102,
+      "stock": 101,
       "known_low": 220,
       "cumulative_change": 210
     },
@@ -68,7 +68,7 @@
       "price": 320,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 451,
+      "stock": 449,
       "known_low": 320,
       "cumulative_change": 133
     },
@@ -76,12 +76,12 @@
       "id": 2454,
       "target_name": "PS5 漫威金刚狼",
       "baseline": 229,
-      "price": 170,
+      "price": 174,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 1092,
+      "stock": 1091,
       "known_low": 169,
-      "cumulative_change": 59
+      "cumulative_change": 55
     },
     {
       "id": 2457,
@@ -90,7 +90,7 @@
       "price": 194,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 855,
+      "stock": 864,
       "known_low": 175,
       "cumulative_change": 51
     },
@@ -101,7 +101,7 @@
       "price": 309,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 618,
+      "stock": 623,
       "known_low": 302,
       "cumulative_change": 71
     },
@@ -112,7 +112,7 @@
       "price": 255,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 91,
+      "stock": 93,
       "known_low": 255,
       "cumulative_change": 44
     },
@@ -123,7 +123,7 @@
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 86,
+      "stock": 84,
       "known_low": 200,
       "cumulative_change": 79
     },
@@ -134,12 +134,12 @@
       "price": 219,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 85,
+      "stock": 90,
       "known_low": 219,
       "cumulative_change": 30
     }
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": 44
+  "scan_seconds": 38
 }
