@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T07:56:56+08:00",
+  "fetched_at": "2026-12-14T09:02:22+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -24,7 +24,7 @@
       "price": 95,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 29,
+      "stock": 30,
       "known_low": 84,
       "cumulative_change": 43
     },
@@ -35,7 +35,7 @@
       "price": 132,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 498,
+      "stock": 500,
       "known_low": 109,
       "cumulative_change": 13
     },
@@ -57,7 +57,7 @@
       "price": 239,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装（版本随机）",
-      "stock": 230,
+      "stock": 231,
       "known_low": 225,
       "cumulative_change": 66
     },
@@ -65,12 +65,12 @@
       "id": 2453,
       "target_name": "NS2 艾尔登法环 褪色者版",
       "baseline": 453,
-      "price": 310,
+      "price": 315,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 447,
+      "stock": 442,
       "known_low": 310,
-      "cumulative_change": 143
+      "cumulative_change": 138
     },
     {
       "id": 2454,
@@ -79,7 +79,7 @@
       "price": 180,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 1096,
+      "stock": 1101,
       "known_low": 169,
       "cumulative_change": 49
     },
@@ -90,7 +90,7 @@
       "price": 210,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 5,
+      "stock": 9,
       "known_low": 175,
       "cumulative_change": 35
     },
@@ -98,12 +98,12 @@
       "id": 2464,
       "target_name": "NS2 火焰纹章 万紫千红",
       "baseline": 380,
-      "price": 318,
+      "price": 319,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 627,
+      "stock": 628,
       "known_low": 302,
-      "cumulative_change": 62
+      "cumulative_change": 61
     },
     {
       "id": 2542,
@@ -112,7 +112,7 @@
       "price": 255,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 100,
+      "stock": 102,
       "known_low": 255,
       "cumulative_change": 44
     },
@@ -123,7 +123,7 @@
       "price": 205,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 84,
+      "stock": 83,
       "known_low": 200,
       "cumulative_change": 74
     },
@@ -141,5 +141,5 @@
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": 38
+  "scan_seconds": 44
 }
