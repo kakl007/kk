@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T12:53:05+08:00",
+  "fetched_at": "2026-12-21T12:21:50+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -24,7 +24,7 @@
       "price": 95,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 35,
+      "stock": 41,
       "known_low": 84,
       "cumulative_change": 43
     },
@@ -35,7 +35,7 @@
       "price": 144,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 499,
+      "stock": 1577,
       "known_low": 109,
       "cumulative_change": 1
     },
@@ -46,7 +46,7 @@
       "price": 258,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 114,
+      "stock": 233,
       "known_low": 220,
       "cumulative_change": 196
     },
@@ -57,7 +57,7 @@
       "price": 249,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装（版本随机）",
-      "stock": 231,
+      "stock": 531,
       "known_low": 225,
       "cumulative_change": 56
     },
@@ -68,7 +68,7 @@
       "price": 323,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 438,
+      "stock": 797,
       "known_low": 310,
       "cumulative_change": 130
     },
@@ -76,12 +76,12 @@
       "id": 2454,
       "target_name": "PS5 漫威金刚狼",
       "baseline": 229,
-      "price": 200,
+      "price": 198,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 1113,
+      "stock": 1705,
       "known_low": 169,
-      "cumulative_change": 29
+      "cumulative_change": 31
     },
     {
       "id": 2457,
@@ -90,7 +90,7 @@
       "price": 209,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 43,
+      "stock": 1830,
       "known_low": 175,
       "cumulative_change": 36
     },
@@ -98,12 +98,12 @@
       "id": 2464,
       "target_name": "NS2 火焰纹章 万紫千红",
       "baseline": 380,
-      "price": 323,
+      "price": 321,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 660,
+      "stock": 950,
       "known_low": 302,
-      "cumulative_change": 57
+      "cumulative_change": 59
     },
     {
       "id": 2542,
@@ -112,7 +112,7 @@
       "price": 264,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 104,
+      "stock": 291,
       "known_low": 255,
       "cumulative_change": 35
     },
@@ -120,26 +120,26 @@
       "id": 2543,
       "target_name": "PS5 致命躯壳2",
       "baseline": 279,
-      "price": 205,
+      "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 79,
+      "stock": 151,
       "known_low": 200,
-      "cumulative_change": 74
+      "cumulative_change": 79
     },
     {
       "id": 2617,
       "target_name": "NS2 龙之信条2 黑暗再临",
       "baseline": 249,
-      "price": 204,
+      "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 103,
-      "known_low": 204,
-      "cumulative_change": 45
+      "stock": 265,
+      "known_low": 200,
+      "cumulative_change": 49
     }
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": 31
+  "scan_seconds": null
 }
