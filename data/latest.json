@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T10:01:24+08:00",
+  "fetched_at": "2026-12-23T08:00:17+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -23,7 +23,7 @@
       "baseline": 138,
       "price": 95,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
+      "sku_label": "简体中文,二手盒装",
       "stock": 42,
       "known_low": 84,
       "cumulative_change": 43
@@ -34,8 +34,8 @@
       "baseline": 145,
       "price": 144,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 1580,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 506,
       "known_low": 109,
       "cumulative_change": 1
     },
@@ -45,8 +45,8 @@
       "baseline": 454,
       "price": 258,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 237,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 118,
       "known_low": 220,
       "cumulative_change": 196
     },
@@ -56,8 +56,8 @@
       "baseline": 305,
       "price": 249,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 533,
+      "sku_label": "中文,二手盒装（版本随机）",
+      "stock": 231,
       "known_low": 225,
       "cumulative_change": 56
     },
@@ -67,8 +67,8 @@
       "baseline": 453,
       "price": 323,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 797,
+      "sku_label": "中文,二手盒装 现货即发",
+      "stock": 437,
       "known_low": 310,
       "cumulative_change": 130
     },
@@ -78,8 +78,8 @@
       "baseline": 229,
       "price": 198,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 1708,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 1130,
       "known_low": 169,
       "cumulative_change": 31
     },
@@ -89,8 +89,8 @@
       "baseline": 245,
       "price": 209,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 1841,
+      "sku_label": "简体中文,二手盒装 现货即发",
+      "stock": 68,
       "known_low": 175,
       "cumulative_change": 36
     },
@@ -100,8 +100,8 @@
       "baseline": 380,
       "price": 318,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 959,
+      "sku_label": "中文,二手盒装",
+      "stock": 678,
       "known_low": 302,
       "cumulative_change": 62
     },
@@ -109,12 +109,12 @@
       "id": 2542,
       "target_name": "NS2 最终幻想 共鸣（订购）",
       "baseline": 299,
-      "price": 264,
+      "price": 262,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 292,
+      "sku_label": "中文,二手盒装",
+      "stock": 108,
       "known_low": 255,
-      "cumulative_change": 35
+      "cumulative_change": 37
     },
     {
       "id": 2543,
@@ -122,8 +122,8 @@
       "baseline": 279,
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 151,
+      "sku_label": "简体中文,二手盒装",
+      "stock": 77,
       "known_low": 200,
       "cumulative_change": 79
     },
@@ -133,13 +133,13 @@
       "baseline": 249,
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
-      "sku_label": "二手盒装",
-      "stock": 266,
+      "sku_label": "中文,二手盒装",
+      "stock": 103,
       "known_low": 200,
       "cumulative_change": 49
     }
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": null
+  "scan_seconds": 43
 }
