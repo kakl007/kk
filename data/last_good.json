@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T08:00:17+08:00",
+  "fetched_at": "2026-12-24T08:01:52+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -24,7 +24,7 @@
       "price": 95,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 42,
+      "stock": 43,
       "known_low": 84,
       "cumulative_change": 43
     },
@@ -35,7 +35,7 @@
       "price": 144,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 506,
+      "stock": 507,
       "known_low": 109,
       "cumulative_change": 1
     },
@@ -46,7 +46,7 @@
       "price": 258,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 118,
+      "stock": 119,
       "known_low": 220,
       "cumulative_change": 196
     },
@@ -68,7 +68,7 @@
       "price": 323,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 437,
+      "stock": 442,
       "known_low": 310,
       "cumulative_change": 130
     },
@@ -79,7 +79,7 @@
       "price": 198,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 1130,
+      "stock": 1133,
       "known_low": 169,
       "cumulative_change": 31
     },
@@ -90,7 +90,7 @@
       "price": 209,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 68,
+      "stock": 64,
       "known_low": 175,
       "cumulative_change": 36
     },
@@ -101,7 +101,7 @@
       "price": 318,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 678,
+      "stock": 680,
       "known_low": 302,
       "cumulative_change": 62
     },
@@ -112,7 +112,7 @@
       "price": 262,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 108,
+      "stock": 116,
       "known_low": 255,
       "cumulative_change": 37
     },
@@ -123,7 +123,7 @@
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 77,
+      "stock": 79,
       "known_low": 200,
       "cumulative_change": 79
     },
@@ -134,12 +134,12 @@
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 103,
+      "stock": 104,
       "known_low": 200,
       "cumulative_change": 49
     }
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": 43
+  "scan_seconds": 37
 }
