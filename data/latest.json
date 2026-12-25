@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T08:01:52+08:00",
+  "fetched_at": "2026-12-25T10:03:33+08:00",
   "timezone": "Asia/Shanghai",
   "source": "https://hailuo.dwzjd.com/pages/goods_details/index?id={id}",
   "status": "ok",
@@ -21,23 +21,23 @@
       "id": 778,
       "target_name": "PS5 龙之信条2",
       "baseline": 138,
-      "price": 95,
+      "price": 90,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
       "stock": 43,
       "known_low": 84,
-      "cumulative_change": 43
+      "cumulative_change": 48
     },
     {
       "id": 789,
       "target_name": "PS5 巫师3年度版",
       "baseline": 145,
-      "price": 144,
+      "price": 139,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 507,
+      "stock": 509,
       "known_low": 109,
-      "cumulative_change": 1
+      "cumulative_change": 6
     },
     {
       "id": 2183,
@@ -46,7 +46,7 @@
       "price": 258,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 119,
+      "stock": 124,
       "known_low": 220,
       "cumulative_change": 196
     },
@@ -65,23 +65,23 @@
       "id": 2453,
       "target_name": "NS2 艾尔登法环 褪色者版",
       "baseline": 453,
-      "price": 323,
+      "price": 329,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装 现货即发",
-      "stock": 442,
+      "stock": 438,
       "known_low": 310,
-      "cumulative_change": 130
+      "cumulative_change": 124
     },
     {
       "id": 2454,
       "target_name": "PS5 漫威金刚狼",
       "baseline": 229,
-      "price": 198,
+      "price": 194,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 1133,
+      "stock": 1135,
       "known_low": 169,
-      "cumulative_change": 31
+      "cumulative_change": 35
     },
     {
       "id": 2457,
@@ -90,7 +90,7 @@
       "price": 209,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装 现货即发",
-      "stock": 64,
+      "stock": 60,
       "known_low": 175,
       "cumulative_change": 36
     },
@@ -101,7 +101,7 @@
       "price": 318,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 680,
+      "stock": 692,
       "known_low": 302,
       "cumulative_change": 62
     },
@@ -112,7 +112,7 @@
       "price": 262,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 116,
+      "stock": 122,
       "known_low": 255,
       "cumulative_change": 37
     },
@@ -123,7 +123,7 @@
       "price": 200,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "简体中文,二手盒装",
-      "stock": 79,
+      "stock": 75,
       "known_low": 200,
       "cumulative_change": 79
     },
@@ -131,15 +131,15 @@
       "id": 2617,
       "target_name": "NS2 龙之信条2 黑暗再临",
       "baseline": 249,
-      "price": 200,
+      "price": 198,
       "price_source": "logged_in_browser_sale_price",
       "sku_label": "中文,二手盒装",
-      "stock": 104,
-      "known_low": 200,
-      "cumulative_change": 49
+      "stock": 106,
+      "known_low": 198,
+      "cumulative_change": 51
     }
   ],
   "missing_ids": [],
   "price_errors": {},
-  "scan_seconds": 37
+  "scan_seconds": 31
 }
